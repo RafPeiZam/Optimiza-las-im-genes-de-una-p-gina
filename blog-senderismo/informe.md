@@ -14,7 +14,7 @@ El ahorro es (peso original − peso WebP) / peso original × 100.
 | foto-2 |    2,28MB     |       1440         |   35.8KB  |          98KB        |        97%          |
 | foto-3 |    2,29MB     |       1440         |   32.7KB  |          95KB        |        98%          |
 | foto-4 |    2,25MB     |       1440         |   34.3KB  |          98KB        |        97%          |
-| Total  |               |                    |   36.4KB  |          95KB        |        98%          |
+| Total  |    9,11MB     |       1440         |  136.4KB  |         390KB        |       98,5%         |
 
 ## 2. Calidad elegida en cada foto
 
