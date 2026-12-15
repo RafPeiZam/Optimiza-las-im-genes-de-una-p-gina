@@ -11,10 +11,10 @@ El ahorro es (peso original − peso WebP) / peso original × 100.
 | Imagen | Peso original | Anchura final (px) | Peso WebP | Peso JPEG optimizado | Ahorro del WebP (%) |
 |--------|---------------|--------------------|-----------|----------------------|---------------------|
 | foto-1 |    2,29MB     |       1440         |   33.6KB  |          99KB        |        99%          |
-| foto-2 |    2,28MB     |       1440         |           |                      |                     |
-| foto-3 |    2,29MB     |       1440         |           |                      |                     |
-| foto-4 |    2,25MB     |       1440         |           |                      |                     |
-| Total  |               |                    |           |                      |                     |
+| foto-2 |    2,28MB     |       1440         |   35.8KB  |          98KB        |        97%          |
+| foto-3 |    2,29MB     |       1440         |   32.7KB  |          95KB        |        98%          |
+| foto-4 |    2,25MB     |       1440         |   34.3KB  |          98KB        |        97%          |
+| Total  |               |                    |   36.4KB  |          95KB        |        98%          |
 
 ## 2. Calidad elegida en cada foto
 
